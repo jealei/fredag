@@ -87,6 +87,10 @@ body {
   padding: 0;
 }
 
+.countdown-row:last-child {
+  margin-right: 0;
+}
+
 .countdown-value {
   font-weight: bold;
   font-size: 4rem;
@@ -112,6 +116,7 @@ body {
 }
 
 .video-container iframe {
+  box-sizing: border-box;
   position: absolute;
   top: 0;
   left: 0;
@@ -119,22 +124,15 @@ body {
   height: 100%;
 }
 
-.missing-content {
-  height: 450px; /* Adjust the height as per your needs */
-  /* Add any other desired styles */
-}
-
 .banner {
-  width: 600px;
+  box-sizing: border-box;
+  width: 640px;
+  max-width: 100%;
   padding: 20px;
 }
 
 /* Responsive Styles */
 @media (max-width: 768px) {
-  .missing-content {
-    height: 230px; /* Adjust the height as per your needs */
-    /* Add any other desired styles */
-  }
   .countdown-value {
     font-size: 2rem;
   }
